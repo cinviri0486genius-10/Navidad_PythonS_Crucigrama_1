@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crucigrama Navideño - Python, Turtle & Pygame</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <!-- Lienzo para nieve cayendo -->
+    <canvas id="snow-canvas"></canvas>
+
+    <!-- Luces navideñas superiores -->
+    <div class="christmas-lights">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="main-wrapper">
+        <header>
+            <h1 class="title-3d">🎄 Crucigrama Navideño Python 🐍</h1>
+            <p class="subtitle">Resuelve los retos de Fundamentos, Turtle, Pygame, Time, Random y Ciclos</p>
+            <div class="toolbar">
+                <button id="check-btn" class="btn btn-green">✅ Verificar</button>
+                <button id="hint-btn" class="btn btn-gold">💡 Pista (Letra)</button>
+                <button id="reset-btn" class="btn btn-red">🔄 Reiniciar</button>
+            </div>
+        </header>
+
+        <div class="crossword-layout">
+            <!-- Tablero del crucigrama -->
+            <section class="board-section">
+                <div id="active-clue-banner" class="active-clue-banner">
+                    Haz clic en una casilla o pista para comenzar 🎅
+                </div>
+                <div id="crossword-grid" class="crossword-grid"></div>
+            </section>
+
+            <!-- Panel de pistas Horizontales y Verticales -->
+            <aside class="clues-section">
+                <div class="clue-group">
+                    <h2>➡️ Horizontales</h2>
+                    <ul id="across-clues" class="clue-list"></ul>
+                </div>
+                <div class="clue-group">
+                    <h2>⬇️ Verticales</h2>
+                    <ul id="down-clues" class="clue-list"></ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Modal de Victoria -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>🎅 ¡Crucigrama Completado! 🎄</h2>
+            <p>¡Dominas Python, Turtle, Pygame, Random, Time y los ciclos!</p>
+            <button id="play-again-btn" class="btn btn-gold">Jugar de nuevo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
